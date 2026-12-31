@@ -1,15 +1,8 @@
 /* =============================================
    FOOTER: shared by all pages
    Link this file after the page's own styles
+   Fonts and sizes are in typography.css
 ============================================= */
-
-/* EB Garamond under its own name, so it only affects the footer */
-@font-face {
-    font-family: "Footer Garamond";
-    src: url("../fonts/eb-garamond-latin.woff2") format("woff2");
-    font-weight: 300 400;
-    font-display: swap;
-}
 
 .footer {
     background: #2B1D0E;
@@ -26,8 +19,6 @@
 }
 
 .footer-links a {
-    font-family: sans-serif;
-    font-size: 18px;
     font-weight: 400;
     line-height: 1.6;
     color: rgba(245, 240, 230, .80);
@@ -42,8 +33,6 @@
 
 .footer-copy {
     margin: 0 0 18px;
-    font-family: sans-serif;
-    font-size: 14px;
     font-weight: 400;
     line-height: 1.6;
     color: rgba(245, 240, 230, .75);
@@ -52,8 +41,6 @@
 .footer-tagline {
     max-width: 460px;
     margin: 0 auto;
-    font-family: sans-serif;
-    font-size: 14px;
     font-weight: 400;
     line-height: 1.8;
     color: rgba(245, 240, 230, .80);
@@ -63,19 +50,10 @@
 @media (max-width: 768px) {
     .footer-copy {
         margin-bottom: 14px;
-        font-size: 13px;
     }
 
     .footer-tagline {
         max-width: 320px;
         line-height: 1.7;
-    }
-}
-
-/* Laptop font. !important is needed to beat the "body *" font rule in the page styles */
-@media (min-width: 769px) {
-    .footer,
-    .footer * {
-        font-family: "Footer Garamond", "EB Garamond", serif !important;
     }
 }

@@ -1,0 +1,122 @@
+/* =============================================
+   TEXT FONTS AND SIZES: shared by all pages
+   Link this file after the page's own styles.
+   Headlines are set in each page's own styles.
+   !important on fonts beats the "body *" rule in the page styles.
+============================================= */
+
+/* ---------- Logo: 31px laptop, 28px phone ---------- */
+.brand-name,
+.brand-name span {
+    font-family: "Cormorant Garamond", serif !important;
+}
+
+.brand-name {
+    font-size: 31px !important;
+}
+
+/* ---------- Accent text: 22px laptop, 20px phone ---------- */
+.story-heading span,
+.guardian-chapter,
+.heritage-chapter {
+    font-family: "Cormorant Garamond", serif !important;
+    font-size: 22px;
+}
+
+.guardian-intro,
+.blogs-intro {
+    font-family: "EB Garamond", serif !important;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+/* ---------- Main Home paragraphs: 20px laptop, 18px phone ---------- */
+.claim-text,
+.story-content p,
+.guardian-text,
+.heritage-intro {
+    font-family: "EB Garamond", serif !important;
+    font-size: 20px;
+}
+
+/* ---------- All other reading text: 18px ---------- */
+.heritage-content p,
+.explore-hero p,
+.tour-hook,
+.explore-help p,
+.contact-intro,
+.contact-details p,
+.contact-details a,
+.about-intro,
+.about-note,
+.about-signature,
+.guardian-subtitle,
+.guardian-list li,
+.guardian-note,
+.blog-description,
+.terms-hero p,
+.policy-card,
+.footer-links a {
+    font-family: "EB Garamond", serif !important;
+    font-size: 18px;
+}
+
+.contact-details p,
+.about-intro {
+    font-weight: 400;
+}
+
+/* ---------- Small text: 16px ---------- */
+.nav-left .nav-link,
+.nav-links a,
+.nav-links.open a,
+.contact-navigation-item,
+.guardian-label,
+.guardian-link,
+.final-cta-btn,
+.whatsapp-button,
+.enquiry-button,
+.contact-details span,
+.read-more-btn,
+.blog-link,
+.terms-hero .eyebrow {
+    font-family: "EB Garamond", serif !important;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.tour-route,
+.tour-duration,
+.tour-meta {
+    font-family: "EB Garamond", serif !important;
+    font-size: 16px;
+}
+
+/* ---------- Footer small print: 14px ---------- */
+.footer-copy,
+.footer-tagline {
+    font-family: "EB Garamond", serif !important;
+    font-size: 14px;
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 768px) {
+    .brand-name {
+        font-size: 28px !important;
+    }
+
+    .story-heading span,
+    .guardian-chapter,
+    .heritage-chapter,
+    .guardian-intro,
+    .blogs-intro {
+        font-size: 20px;
+    }
+
+    .claim-text,
+    .story-content p,
+    .guardian-text,
+    .heritage-intro {
+        font-size: 18px;
+    }
+}
