@@ -1707,7 +1707,7 @@ a {
     }
 
     .contact-intro {
-        font-size: 19px;
+        font-size: 17px;
         line-height: 1.6;
         max-width: 100%;
     }
@@ -1724,11 +1724,13 @@ a {
     .contact-details {
 
         max-width: 100%;
+        padding-left: 24px;
     }
 
     .contact-details p {
 
         margin-bottom: 20px;
+        font-weight: 400;
     }
 
     .contact-details span {
@@ -1793,6 +1795,17 @@ a {
         padding: 20px 24px 32px;
         margin-top: 0;
         scroll-margin-top: 60px;
+    }
+
+    .about-title {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .about-intro {
+        font-size: 17px;
+        font-weight: 400;
+        line-height: 1.6;
     }
 
     .about-container {
