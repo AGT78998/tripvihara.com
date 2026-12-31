@@ -199,12 +199,12 @@ a {
 
 .contact-section {
     background: #F4EBDD;
-    padding: 68px 0 140px;
+    padding: 36px 0 120px;
 }
 
 .contact-header {
     max-width: 980px;
-    margin: 0 auto 100px;
+    margin: 0 auto 44px;
     padding: 0 40px;
     text-align: center;
 }
@@ -292,7 +292,7 @@ a {
 
     color: #6B4F3A;
 
-    margin-bottom: 40px;
+    margin-bottom: 24px;
 }
 
 .contact-details a {
@@ -478,7 +478,7 @@ a {
 
 .about-section {
     background: #F4EBDD;
-    padding: 0px 0 70px;
+    padding: 0px 0 36px;
     margin-top: -81px;
 }
 
@@ -630,7 +630,7 @@ a {
 
     max-width: 680px;
 
-    margin-bottom: 48px;
+    margin-bottom: 24px;
 }
 
 .about-note p {
@@ -659,7 +659,7 @@ a {
 
     background: #F4EBDD;
 
-    padding: 45px 0 140px;
+    padding: 28px 0 64px;
     margin-top: 0;
 }
 
@@ -707,7 +707,7 @@ a {
 
     text-align: center;
 
-    margin-bottom: 56px;
+    margin-bottom: 36px;
     max-width: 900px;
     width: calc(100% + 320px);
     margin-left: -160px;
@@ -736,7 +736,7 @@ a {
 
     padding-left: 22px;
 
-    margin-bottom: 48px;
+    margin-bottom: 32px;
 }
 
 .guardian-list li {
@@ -1165,7 +1165,7 @@ a {
 
     background: #F4EBDD;
 
-    padding: 0px 0 140px;
+    padding: 0px 0 72px;
 }
 
 /* Header */
@@ -1174,7 +1174,7 @@ a {
 
     max-width: 980px;
 
-    margin: 0 auto 100px;
+    margin: 0 auto 44px;
 
     padding: 0 40px;
 
@@ -1630,6 +1630,21 @@ a {
     color: #C8922A;
 }
 
+/* About Us on laptops: bring the text closer to the photo */
+@media (min-width: 769px) {
+    .about-container {
+        gap: 56px;
+    }
+
+    .about-image {
+        flex: 0 0 35%;
+    }
+
+    .about-image img {
+        width: 100%;
+    }
+}
+
 /* Mobile adjustments */
 @media (max-width: 768px) {
     .hero {
@@ -1661,11 +1676,11 @@ a {
     }
 
     .contact-section {
-        padding: 80px 24px;
+        padding: 44px 24px 24px;
     }
 
     .contact-header {
-        margin: 0 auto 60px;
+        margin: 0 auto 36px;
         padding: 0;
     }
 
@@ -1712,7 +1727,7 @@ a {
 
     .contact-details p {
 
-        margin-bottom: 28px;
+        margin-bottom: 20px;
     }
 
     .contact-details span {
@@ -1774,7 +1789,9 @@ a {
     }
 
     .about-section {
-        padding: 80px 24px;
+        padding: 20px 24px 32px;
+        margin-top: 0;
+        scroll-margin-top: 60px;
     }
 
     .about-container {
@@ -1784,7 +1801,7 @@ a {
 
         flex-direction: column;
 
-        gap: 40px;
+        gap: 16px;
 
         align-items: center;
 
@@ -1836,7 +1853,7 @@ a {
 
         max-width: 100%;
 
-        margin-bottom: 32px;
+        margin-bottom: 20px;
     }
 
     .about-note p {
@@ -1853,7 +1870,7 @@ a {
 
     .guardian-section {
 
-        padding: 80px 24px;
+        padding: 32px 24px;
     }
 
     .guardian-container {
@@ -1884,7 +1901,7 @@ a {
 
         line-height: 1.6;
 
-        margin-bottom: 40px;
+        margin-bottom: 28px;
 
         max-width: 100%;
 
@@ -1904,7 +1921,7 @@ a {
 
         padding-left: 22px;
 
-        margin-bottom: 36px;
+        margin-bottom: 24px;
     }
 
     .guardian-list li {
@@ -1925,12 +1942,12 @@ a {
 
     .blogs-section {
 
-        padding: 80px 24px;
+        padding: 32px 24px 56px;
     }
 
     .blogs-header {
 
-        margin: 0 auto 60px;
+        margin: 0 auto 36px;
 
         padding: 0;
     }
@@ -2590,7 +2607,7 @@ a {
 
     .guardian-section {
 
-        padding: 80px 24px;
+        padding: 32px 24px;
 
     }
 
