@@ -22,14 +22,12 @@ const readMoreBtn = document.getElementById("readMoreBtn");
 const aboutMore = document.querySelector(".about-more");
 
 if (readMoreBtn && aboutMore) {
-    const btnText = readMoreBtn.querySelector(".btn-text");
-
     readMoreBtn.addEventListener("click", function () {
         aboutMore.classList.toggle("show");
         readMoreBtn.classList.toggle("active");
 
-        btnText.textContent = aboutMore.classList.contains("show")
+        readMoreBtn.textContent = aboutMore.classList.contains("show")
             ? "Read Less"
-            : "Read More";
+            : "Read More ...";
     });
 }
