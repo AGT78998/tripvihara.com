@@ -28,9 +28,9 @@
 .footer-links a {
     font-family: sans-serif;
     font-size: 18px;
-    font-weight: 300;
+    font-weight: 400;
     line-height: 1.6;
-    color: #f5f0ea;
+    color: rgba(245, 240, 230, .80);
     text-decoration: none;
     transition: opacity 0.2s ease;
 }
