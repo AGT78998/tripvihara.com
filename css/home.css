@@ -915,6 +915,13 @@ a {
 
 }
 
+/* Chapter I: keep side margins on 14 inch laptops */
+@media (min-width: 1025px) and (max-width: 1400px) {
+    .story-row {
+        padding: 0 80px;
+    }
+}
+
 /* this si to recuce the circle image for mob screen. */
 @media (max-width: 768px) {
     .round-images {
