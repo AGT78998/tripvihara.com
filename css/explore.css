@@ -153,7 +153,7 @@ img {
     margin: 0 0 22px;
 
     font-family: "Cormorant Garamond", serif;
-    font-size: 52px;
+    font-size: 40px;
     font-weight: 600;
 
     color: var(--deep-brown);
@@ -172,7 +172,7 @@ img {
 @media (max-width: 768px) {
 
     .explore-hero h1 {
-        font-size: 30px;
+        font-size: 28px;
         line-height: 1.2;
     }
 }
@@ -233,7 +233,7 @@ img {
     margin: 0 0 12px;
 
     font-family: "Cormorant Garamond", serif;
-    font-size: 31px;
+    font-size: 32px;
     font-weight: 600;
     line-height: 1.1;
 
@@ -664,7 +664,7 @@ img {
     .explore-hero h1 {
         margin-bottom: 18px;
 
-        font-size: 40px;
+        font-size: 28px;
     }
 
     .explore-hero p {
@@ -693,7 +693,7 @@ img {
     }
 
     .tour-name {
-        font-size: 27px;
+        font-size: 24px;
         line-height: 1.15;
     }
 
@@ -774,7 +774,7 @@ img {
     .explore-help h2 {
         margin-bottom: 28px;
 
-        font-size: 34px;
+        font-size: 28px;
     }
 
     .explore-help-actions {

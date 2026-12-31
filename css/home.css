@@ -476,6 +476,7 @@ a {
 }
 
 .story-ending h2 {
+    font-size: 40px;
     color: #2B1D0E;
 }
 
@@ -667,7 +668,7 @@ a {
 
     font-family: "Cormorant Garamond", serif;
 
-    font-size: 30px;
+    font-size: 32px;
 
     font-weight: 600;
 
@@ -1504,7 +1505,7 @@ a {
     }
 
     .story-content h2 {
-        font-size: 23px;
+        font-size: 24px;
         line-height: 1.25;
         margin-bottom: 18px;
     }
@@ -1520,7 +1521,7 @@ a {
     }
 
     .story-ending h2 {
-    font-size: max(5vw, min(6vw, 24px));
+    font-size: min(6vw, 24px);
     letter-spacing: 0;
     line-height: 1.3;
     margin-bottom: 0;
